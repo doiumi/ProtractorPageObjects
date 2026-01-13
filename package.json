@@ -1,7 +1,7 @@
 {
   "devDependencies": {
     "astrolabe": "~0.3.4-alpha",
-    "lodash": "~2.3.0",
+    "lodash": "~4.17.21",
     "protractor": "~0.12.1",
     "chai": "~1.9.0",
     "chai-as-promised": "~4.1.0"
